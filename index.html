@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Page with JavaScript</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header section with title and dark mode toggle -->
+    <header>
+        <h1>Interactive Web Page</h1>
+        <p>I am trying to explore JavaScript interactivity</p>
+        <!-- Dark mode toggle button -->
+        <button id="darkModeToggle" class="dark-mode-btn">Dark Mode</button>
+    </header>
+
+    <main>
+        <!-- Section 1: Event Handling Examples -->
+        <section id="event-handling">
+            <h2>Event Handling Examples</h2>
+            <div class="event-examples">
+                <!-- Click event example -->
+                <div class="event-box" id="clickBox">
+                    <h3>Click Event</h3>
+                    <p>Click this box to see an alert. Hopefully.</p>
+                </div>
+                <!-- Mouseover event example -->
+                <div class="event-box" id="mouseoverBox">
+                    <h3>Mouseover Event</h3>
+                    <p>Hover over this box to change its colour. Again, I hope it works.</p>
+                </div>
+                <!-- Keypress event example -->
+                <div class="event-box" id="keypressBox">
+                    <h3>Keypress Event</h3>
+                    <p>Type anywhere to see the last key pressed. Abra Cadabra!</p>
+                    <p id="lastKey">Last key: </p>
+                </div>
+                <!-- Double click event example -->
+                <div class="event-box" id="doubleClickBox">
+                    <h3>Double Click Event</h3>
+                    <p>Double click this box to toggle its size</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Interactive Elements -->
+        <section id="interactive-elements">
+            <h2>Interactive Elements</h2>
+            <div class="interactive-section">
+                <!-- Counter game -->
+                <div class="feature counter-game">
+                    <h3>Counter Game</h3>
+                    <div class="counter-value" id="counterValue">0</div>
+                    <button id="incrementBtn">Increment</button>
+                    <button id="decrementBtn">Decrement</button>
+                    <button id="resetBtn">Reset</button>
+                </div>
+
+                <!-- FAQ section -->
+                <div class="feature faq-section">
+                    <h3>FAQ Section</h3>
+                    <div class="faq-item">
+                        <div class="faq-question">What is JavaScript used for?</div>
+                        <div class="faq-answer">JavaScript is primarily used for enhancing web pages to provide a more interactive experience.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">What are events in JavaScript?</div>
+                        <div class="faq-answer">Events are actions or occurrences that happen in the system you're programming, which the system tells you about so you can respond to them.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">What is form validation?</div>
+                        <div class="faq-answer">Form validation is the process of ensuring that user input is clean, correct, and useful before submitting it to the server.</div>
+                    </div>
+                </div>
+
+                <!-- Tabbed interface -->
+                <div class="feature tabbed-interface">
+                    <h3>Tabbed Interface</h3>
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="tab1">Tab 1</button>
+                        <button class="tab-btn" data-tab="tab2">Tab 2</button>
+                        <button class="tab-btn" data-tab="tab3">Tab 3</button>
+                    </div>
+                    <div class="tab-content">
+                        <div id="tab1" class="tab-pane active">
+                            <p>This is the content for Tab 1. Javascript things, these.</p>
+                        </div>
+                        <div id="tab2" class="tab-pane">
+                            <p>This is the content for Tab 2. You can put any content here you'd like.</p>
+                        </div>
+                        <div id="tab3" class="tab-pane">
+                            <p>This is the content for Tab 3.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dropdown menu -->
+                <div class="feature dropdown-menu">
+                    <h3>Dropdown Menu</h3>
+                    <div class="dropdown">
+                        <button class="dropdown-btn">Select an option ▾</button>
+                        <div class="dropdown-content">
+                            <a href="#" data-value="option1">Option 1</a>
+                            <a href="#" data-value="option2">Option 2</a>
+                            <a href="#" data-value="option3">Option 3</a>
+                        </div>
+                    </div>
+                    <p id="selectedOption">Selected: None</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Form Validation -->
+        <section id="form-validation">
+            <h2>Form Validation</h2>
+            <form id="validationForm">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+                    <div class="error-message" id="nameError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                    <div class="error-message" id="emailError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password">
+                    <div class="error-message" id="passwordError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password:</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword">
+                    <div class="error-message" id="confirmPasswordError"></div>
+                </div>
+
+                <button type="submit" id="submitBtn">Submit</button>
+                <div id="formSuccess" class="success-message"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Interactive Web Page with JavaScript - Assignment</p>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
